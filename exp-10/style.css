@@ -1,5 +1,4 @@
 
-/* Basic Styling */
 * {
     margin: 0;
     padding: 0;
@@ -10,7 +9,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Navbar Styling */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -20,13 +18,11 @@ body {
     padding: 15px 20px;
 }
 
-/* Logo */
 .logo {
     font-size: 24px;
     font-weight: bold;
 }
 
-/* Navigation Links */
 .nav-links {
     display: flex;
     gap: 25px;
@@ -39,19 +35,16 @@ body {
     font-weight: bold;
 }
 
-/* Hover Effect */
 .nav-links a:hover,
 .nav-actions a:hover {
     color: orange;
 }
 
-/* Cart and Login */
 .nav-actions {
     display: flex;
     gap: 20px;
 }
 
-/* Hide Checkbox and Hamburger on Desktop */
 #menu-toggle {
     display: none;
 }
@@ -62,35 +55,29 @@ body {
     cursor: pointer;
 }
 
-/* Main Content */
 main {
     padding: 20px;
 }
 
-/* Mobile Responsive Design */
 @media screen and (max-width: 768px) {
 
     .navbar {
         flex-wrap: wrap;
     }
 
-    /* Show Hamburger */
     .hamburger {
         display: block;
         order: 2;
     }
 
-    /* Position Logo */
     .logo {
         order: 1;
     }
 
-    /* Position Cart and Login */
     .nav-actions {
         order: 3;
     }
 
-    /* Hide Navigation Menu Initially */
     .nav-links {
         display: none;
         flex-direction: column;
@@ -101,7 +88,6 @@ main {
         order: 4;
     }
 
-    /* Show Menu When Checkbox Is Checked */
     #menu-toggle:checked ~ .nav-links {
         display: flex;
     }
